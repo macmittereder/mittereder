@@ -22,10 +22,10 @@
     "@types/node": "26.6.6",
     "@types/react": "19.3.0",
     "@typescript/native": "npm:typescript@7.0.2",
-    "eslint": "10.14.0",
+    "eslint": "10.15.0",
     "eslint-plugin-react-hooks": "7.1.1",
     "globals": "17.14.0",
-    "postcss": "8.5.32",
+    "postcss": "8.5.33",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2"
   },
@@ -33,7 +33,7 @@
     "@babel/core": "7.29.7",
     "@eslint/config-array": "0.23.5",
     "minimatch": "11.0.8",
-    "postcss": "8.5.32",
+    "postcss": "8.5.33",
     "tapable": "2.3.3"
   },
   "engines": {
