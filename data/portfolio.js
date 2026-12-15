@@ -42,8 +42,10 @@ export const workExperience = [
         time: "January 2026 - Present",
         duration: formatDuration(new Date(2026, 0, 1)),
         content: [
-          "Promoted from Software Engineer II",
-          "Improved subscription renewals while renewal failures remained at an all-time low",
+          "Led AutoCharge from design through release, recovering nearly $1 million in membership revenue and processing over 10,000 successful charges by August 2026",
+          "Planned and delivered customer data migrations, including staged backfills of 10 million email records and 11 million default payment records",
+          "Built Prometheus metrics and Grafana monitoring to surface production issues and track feature performance",
+          "Partnered across teams on payment events and billing APIs, and presented practical AI-assisted development techniques to the department",
         ],
       },
       {
