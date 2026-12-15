@@ -4,7 +4,7 @@ This file provides guidance to Codex when working with code in this repository.
 
 ## Project Overview
 
-Personal portfolio website for Mac Mittereder, a Senior Software Engineer. Built with Next.js 16, React 19, Tailwind CSS 4, and TypeScript 7 tooling. Deployed on Vercel.
+Personal portfolio website for Mackenzie Mittereder, a Senior Software Engineer. Built with Next.js 16, React 19, Tailwind CSS 4, and TypeScript 7 tooling. Deployed on Vercel.
 
 ## Codex Workflow
 
@@ -73,3 +73,11 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

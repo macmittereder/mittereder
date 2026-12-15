@@ -87,7 +87,7 @@ const Navigation = () => {
                 <span className="text-white font-bold text-sm">M</span>
               </div>
               <span className="text-slate-200 font-semibold text-lg hidden md:block group-hover:text-white transition-colors">
-                Mac
+                Mackenzie
               </span>
             </Link>
 

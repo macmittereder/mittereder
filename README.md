@@ -1,6 +1,6 @@
-# Mac Mittereder Portfolio
+# Mackenzie Mittereder Portfolio
 
-Personal portfolio site for Mac Mittereder, a senior software engineer. Built with Next.js App Router, React 19, Tailwind CSS, and TypeScript tooling. Deployed on Vercel.
+Personal portfolio site for Mackenzie Mittereder, a senior software engineer. Built with Next.js App Router, React 19, Tailwind CSS, and TypeScript tooling. Deployed on Vercel.
 
 ## Features
 

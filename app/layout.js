@@ -2,14 +2,14 @@ import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 
 export const metadata = {
-  title: "Mac Mittereder - Software Engineer",
+  title: "Mackenzie Mittereder - Software Engineer",
   description:
-    "Mac Mittereder is a full-stack software engineer who builds web applications with React and .NET.",
+    "Mackenzie Mittereder is a full-stack software engineer who builds web applications with React and .NET.",
   keywords:
     "software engineer, full-stack developer, React, Next.js, portfolio",
-  authors: [{ name: "Mac Mittereder" }],
+  authors: [{ name: "Mackenzie Mittereder" }],
   openGraph: {
-    title: "Mac Mittereder - Software Engineer",
+    title: "Mackenzie Mittereder - Software Engineer",
     description:
       "Full-stack software engineer building web applications with React and .NET.",
     type: "website",

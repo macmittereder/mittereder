@@ -15,7 +15,7 @@ const Footer = () => {
                 <span className="text-white font-bold text-lg">M</span>
               </div>
               <span className="text-white font-bold text-xl tracking-tight">
-                Mac Mittereder
+                Mackenzie Mittereder
               </span>
             </div>
             <div className="flex gap-4">
@@ -42,7 +42,7 @@ const Footer = () => {
 
         <div className="border-t border-slate-900 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-slate-400 text-sm">
-            © {year} Mac Mittereder. All rights reserved.
+            © {year} Mackenzie Mittereder. All rights reserved.
           </p>
           <p className="text-slate-400 text-xs">
             Built with Next.js, Tailwind CSS & Vercel
