@@ -29,9 +29,9 @@ export const workExperience = [
         title: "Software Engineer II",
         time: "March 2024 - January 2026",
         content: [
-          "Built internal tools for customer relations workflows",
-          "Mentored peers and reviewed code",
-          "Kept code coverage near 100% on pull requests with unit and integration tests; added Playwright end-to-end tests",
+          "Contributed to Customer Overview and Customer Search and helped launch the Custom Quotes management tool",
+          "Coordinated the CS Tools application migration to Kubernetes and improved service resilience with circuit breakers and RabbitMQ retries",
+          "Introduced Playwright for end-to-end testing and mentored a teammate transitioning from ColdFusion to C#/.NET",
         ],
       },
     ],
