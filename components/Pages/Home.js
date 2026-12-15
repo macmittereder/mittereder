@@ -37,7 +37,7 @@ const ExperienceCard = ({ experience, index, isVisible }) => {
               </h3>
               {hasMultipleRoles ? (
                 <p className="text-slate-400 text-sm">
-                  {experience.totalTime} {experience.totalTimeSummary}
+                  {experience.totalTime}
                 </p>
               ) : (
                 <p className="text-blue-400 font-medium">{primaryRole.title}</p>
@@ -62,8 +62,7 @@ const ExperienceCard = ({ experience, index, isVisible }) => {
                       {position.title}
                     </h4>
                     <span className="text-xs text-slate-400">
-                      <span className="inline-block whitespace-nowrap">{position.time}</span>{" "}
-                      <span className="inline-block whitespace-nowrap">· {position.duration}</span>
+                      {position.time}
                     </span>
                   </div>
                 </div>
